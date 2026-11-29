@@ -1,0 +1,3 @@
+package com.ps024.billing;
+import org.springframework.data.jpa.repository.JpaRepository;
+public interface InvoiceRepository extends JpaRepository<Invoice, Long> {}
